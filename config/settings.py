@@ -33,8 +33,7 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'localhost',
-    '127.0.0.1',
+    'python-django-production-693a3126.up.railway.app'
 ]
 
 
@@ -171,5 +170,5 @@ REST_FRAMEWORK = {
 }
 
 CSRF_TRUSTED_ORIGINS = [
-    'https://TU-DOMINIO.up.railway.app',
+    'python-django-production-693a3126.up.railway.app',
 ]
