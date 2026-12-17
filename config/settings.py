@@ -33,7 +33,7 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'https://python-django-production-693a3126.up.railway.app'
+    'python-django-production-693a3126.up.railway.app'
 ]
 
 
